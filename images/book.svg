@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" font-family="Arial, sans-serif" font-size="16" text-anchor="middle">
+  <rect width="400" height="300" fill="#f5b82e"/>
+  <rect x="104" y="28" width="192" height="340" rx="26" fill="#083b50"/>
+  <rect x="112" y="36" width="176" height="330" rx="19" fill="#fff"/>
+  <text x="200" y="78" fill="#12323f" font-size="18" font-weight="bold">Choose a time</text>
+  <text x="200" y="104" fill="#4c6672" font-size="14">3 December</text>
+  <rect x="128" y="128" width="144" height="40" rx="8" fill="#0a5a78"/>
+  <text x="200" y="154" fill="#fff">07:00 – 08:00</text>
+  <rect x="128" y="178" width="144" height="40" rx="8" fill="#e4f1f7"/>
+  <text x="200" y="204" fill="#12323f">08:30 – 09:30</text>
+  <rect x="128" y="228" width="144" height="40" rx="8" fill="#e4f1f7"/>
+  <text x="200" y="254" fill="#12323f">10:00 – 11:00</text>
+</svg>

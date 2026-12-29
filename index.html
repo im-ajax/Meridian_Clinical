@@ -1,0 +1,1519 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meridian Clinical</title>
+
+  <link rel="icon" href="images/logo.svg">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="topbar" id="menu-guest" style="display: none">
+    <strong class="brand"><img src="images/logo.svg" alt="">Meridian Clinical</strong>
+    <nav class="topbar-links">
+      <a class="menu-button" id="first-guest" href="#" data-page="page-guest">Home</a>
+      <a class="menu-button" href="#steps-box" data-page="page-guest">How it works</a>
+      <a class="menu-button" href="#tests-box" data-page="page-guest">Tests &amp; prices</a>
+      <a class="menu-button" href="#guide-box" data-page="page-guest">Preparation</a>
+      <a class="menu-button" href="#contact-box" data-page="page-guest">Contact</a>
+    </nav>
+    <div class="topbar-buttons">
+      <button class="button" id="open-signin">Sign in</button>
+      <button class="button primary" id="open-account">Create account</button>
+    </div>
+  </header>
+
+  <div class="layout">
+
+    <header class="portal" id="menu-patient" style="display: none">
+      <div class="portal-top">
+        <strong class="brand"><img src="images/logo.svg" alt="">Meridian Clinical</strong>
+        <span class="portal-name">Patient Portal</span>
+        <div class="portal-user">
+          <img class="avatar" src="images/ayesha.svg" alt="">
+          <div><strong>Ayesha Rahman</strong><span class="small" id="family-count">3 family profiles</span></div>
+          <button class="button sign-out">Sign out</button>
+        </div>
+      </div>
+      <nav class="menu">
+        <a class="menu-button" id="first-patient" href="#" data-page="page-book"><svg class="icon">
+            <use href="#calendar"></use>
+          </svg> Book Collection</a>
+        <a class="menu-button" id="tracker-link" href="#" data-page="page-tracker"><svg class="icon">
+            <use href="#target"></use>
+          </svg> Sample Tracker</a>
+        <a class="menu-button" href="#history-box" data-page="page-tracker"><svg class="icon">
+            <use href="#folder"></use>
+          </svg> Family Reports</a>
+        <a class="menu-button" href="#patient-chat-box" data-page="page-tracker"><svg class="icon">
+            <use href="#chat"></use>
+          </svg> Chat with Lab</a>
+      </nav>
+    </header>
+
+    <header class="portal" id="menu-lab" style="display: none">
+      <div class="portal-top">
+        <strong class="brand"><img src="images/logo.svg" alt="">Meridian Clinical</strong>
+        <span class="portal-name">Diagnostic Lab Portal</span>
+        <div class="portal-user">
+          <img class="avatar" src="images/shapla.svg" alt="">
+          <div><strong>Shapla PathLab</strong><span class="small" id="lab-open-text">Open · 07:00 – 20:00</span></div>
+          <button class="button sign-out">Sign out</button>
+        </div>
+      </div>
+      <nav class="menu">
+        <a class="menu-button" id="first-lab" href="#" data-page="page-orders"><svg class="icon">
+            <use href="#flask"></use>
+          </svg> Orders &amp; Samples</a>
+        <a class="menu-button" href="#lab-tests-box" data-page="page-profile"><svg class="icon">
+            <use href="#microscope"></use>
+          </svg> Tests &amp; Packages</a>
+        <a class="menu-button" href="#collectors-box" data-page="page-profile"><svg class="icon">
+            <use href="#walk"></use>
+          </svg> Sample Collectors</a>
+        <a class="menu-button" href="#lab-chat-box" data-page="page-orders"><svg class="icon">
+            <use href="#chat"></use>
+          </svg> Messages <span class="count">2</span></a>
+        <a class="menu-button" href="#invoices-box" data-page="page-profile"><svg class="icon">
+            <use href="#receipt"></use>
+          </svg> Invoices &amp; Reports</a>
+        <a class="menu-button" href="#lab-info-box" data-page="page-profile"><svg class="icon">
+            <use href="#sliders"></use>
+          </svg> Lab Profile</a>
+      </nav>
+    </header>
+
+    <header class="portal" id="menu-collector" style="display: none">
+      <div class="portal-top">
+        <strong class="brand"><img src="images/logo.svg" alt="">Meridian Clinical</strong>
+        <span class="portal-name">Collector Portal</span>
+        <div class="portal-user">
+          <img class="avatar" src="images/mahmud.svg" alt="">
+          <div><strong>Mahmud Hasan</strong><span class="small">Shapla PathLab · On Shift</span></div>
+          <button class="button sign-out">Sign out</button>
+        </div>
+      </div>
+      <nav class="menu">
+        <a class="menu-button" id="first-collector" href="#" data-page="page-visits"><svg class="icon">
+            <use href="#clipboard"></use>
+          </svg> Assigned Visits</a>
+        <a class="menu-button" href="#handover-box" data-page="page-visits"><svg class="icon">
+            <use href="#box"></use>
+          </svg> Lab Handovers</a>
+        <a class="menu-button" href="#collector-chat-box" data-page="page-visits"><svg class="icon">
+            <use href="#chat"></use>
+          </svg> Messages <span class="count">1</span></a>
+      </nav>
+    </header>
+
+    <header class="portal" id="menu-admin" style="display: none">
+      <div class="portal-top">
+        <strong class="brand"><img src="images/logo.svg" alt="">Meridian Clinical</strong>
+        <span class="portal-name">Admin Portal</span>
+        <div class="portal-user">
+          <img class="avatar" src="images/admin.svg" alt="">
+          <div><strong>System Admin</strong><span class="small">All regions active</span></div>
+          <button class="button sign-out">Sign out</button>
+        </div>
+      </div>
+      <nav class="menu">
+        <a class="menu-button" id="first-admin" href="#" data-page="page-admin"><svg class="icon">
+            <use href="#shield"></use>
+          </svg> Approvals &amp; Stats</a>
+        <a class="menu-button" href="#categories-box" data-page="page-admin"><svg class="icon">
+            <use href="#shapes"></use>
+          </svg> Test Categories</a>
+        <a class="menu-button" href="#rules-box" data-page="page-admin"><svg class="icon">
+            <use href="#money"></use>
+          </svg> Pricing &amp; Rules</a>
+        <a class="menu-button" href="#campaign-box" data-page="page-admin"><svg class="icon">
+            <use href="#speaker"></use>
+          </svg> Campaigns</a>
+      </nav>
+    </header>
+
+    <main class="content">
+
+      <div class="notice" id="notice" style="display: none">
+        <div>
+          <strong id="notice-title"></strong>
+          <p id="notice-text"></p>
+        </div>
+        <button class="link" id="close-notice">Close</button>
+      </div>
+
+      <section class="page" id="page-guest" style="display: none">
+        <div class="hero">
+          <div class="hero-text">
+            <h1>Lab tests at your home</h1>
+            <p>A collector comes to your door and takes the sample. Then you read the report on this website.</p>
+            <div class="hero-buttons">
+              <button class="button gold" id="hero-book">Book a home collection</button>
+              <a class="button clear" href="#tests-box">See tests and prices</a>
+            </div>
+            <p class="hero-phone">Helpline +880 1000-238910, every day 06:30 – 20:00</p>
+          </div>
+          <img class="hero-photo" src="images/home-visit.jpg"
+            alt="A sample collector in a mask and gown takes a blood sample from an older man on his sofa">
+        </div>
+
+        <div class="section" id="steps-box">
+          <h2>How it works</h2>
+          <div class="steps">
+            <div>
+              <img src="images/book.svg" alt="A phone showing three collection times">
+              <h3>1. Book</h3>
+              <p>Choose a test, a lab and a time.</p>
+            </div>
+            <div>
+              <img src="images/collect.jpg" alt="A blood sample being taken from a woman's arm">
+              <h3>2. Collect</h3>
+              <p>A collector visits you and checks your OTP.</p>
+            </div>
+            <div>
+              <img src="images/analyzer.jpg" alt="Sample tubes moving through a lab analyzer">
+              <h3>3. Test</h3>
+              <p>The lab receives the sample and tests it.</p>
+            </div>
+            <div>
+              <img class="from-right" src="images/results.jpg" alt="A lab result sheet on a clipboard">
+              <h3>4. Report</h3>
+              <p>Open or save the report as a PDF.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="section tinted" id="tests-box">
+          <div class="section-title">
+            <div>
+              <h2>Tests and prices</h2>
+              <p>Click a test to see how to prepare for it.</p>
+            </div>
+            <label class="search">
+              <svg class="icon">
+                <use href="#search"></use>
+              </svg>
+              <input type="search" id="guest-search" placeholder="Search test name (e.g. HbA1c, CBC)"
+                aria-label="Search test name">
+            </label>
+          </div>
+
+          <div class="columns">
+            <div>
+              <div class="tabs-row">
+                <div class="tabs" id="guest-tabs">
+                  <label class="tab"><input type="radio" name="guest-table" value="" checked>All (<span
+                      id="tab-tests">6</span>)</label>
+                  <label class="tab"><input type="radio" name="guest-table" value="Hematology">Hematology</label>
+                  <label class="tab"><input type="radio" name="guest-table" value="Biochemistry">Biochemistry</label>
+                  <label class="tab"><input type="radio" name="guest-table" value="Hormone">Hormone</label>
+                  <label class="tab"><input type="radio" name="guest-table" value="Microbiology">Microbiology</label>
+                </div>
+              </div>
+              <div class="table-box">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Test Name</th>
+                      <th>Fasting</th>
+                      <th>Turnaround</th>
+                      <th class="right">From Price</th>
+                    </tr>
+                  </thead>
+                  <tbody class="middle" id="guest-table">
+                    <tr class="clickable chosen">
+                      <td><img class="test-picture" src="images/lipid.svg" alt="">Lipid Panel (Cholesterol)<span
+                          class="small">Biochemistry</span></td>
+                      <td><span class="badge hrs">10–12 hrs</span></td>
+                      <td>18 hrs</td>
+                      <td class="right">38.00 Taka</td>
+                    </tr>
+                    <tr class="clickable">
+                      <td><img class="test-picture" src="images/cbc.svg" alt="">Complete Blood Count (CBC)<span
+                          class="small">Hematology</span></td>
+                      <td><span class="badge not">Not required</span></td>
+                      <td>12 hrs</td>
+                      <td class="right">28.00 Taka</td>
+                    </tr>
+                    <tr class="clickable">
+                      <td><img class="test-picture" src="images/hba1c.svg" alt="">HbA1c (Glycated Hemoglobin)<span
+                          class="small">Biochemistry</span></td>
+                      <td><span class="badge not">Not required</span></td>
+                      <td>18 hrs</td>
+                      <td class="right">35.00 Taka</td>
+                    </tr>
+                    <tr class="clickable">
+                      <td><img class="test-picture" src="images/thyroid.svg" alt="">Thyroid Profile (TSH, T3, T4)<span
+                          class="small">Hormone</span></td>
+                      <td><span class="badge not">Not required</span></td>
+                      <td>24 hrs</td>
+                      <td class="right">42.00 Taka</td>
+                    </tr>
+                    <tr class="clickable">
+                      <td><img class="test-picture" src="images/glucose.svg" alt="">Fasting Blood Glucose<span
+                          class="small">Biochemistry</span></td>
+                      <td><span class="badge hrs">8–10 hrs</span></td>
+                      <td>12 hrs</td>
+                      <td class="right">18.00 Taka</td>
+                    </tr>
+                    <tr class="clickable">
+                      <td><img class="test-picture" src="images/urine.svg" alt="">Urine Culture &amp; Sensitivity<span
+                          class="small">Microbiology</span></td>
+                      <td><span class="badge not">Not required</span></td>
+                      <td>48 hrs</td>
+                      <td class="right">45.00 Taka</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p class="small table-note">The cap colours show the tube that labs usually use for each test.</p>
+            </div>
+
+            <div class="card guide" id="guide-box">
+              <h2>How to prepare</h2>
+              <h3 id="guide-name">Lipid Panel (Cholesterol)</h3>
+              <strong>Fasting</strong>
+              <p id="guide-fasting">10–12 hours overnight fasting required. Plain water is permitted.</p>
+              <strong>Best time for collection</strong>
+              <p id="guide-timing">06:30 AM – 09:30 AM before breakfast.</p>
+              <strong>Good to know</strong>
+              <p id="guide-notes">Avoid alcohol and heavy meals for 24 hours prior to sample collection. Continue
+                prescribed medication unless advised otherwise.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="section split">
+          <img src="images/lab-tubes.jpg" alt="Gloved hands placing a sample tube into a lab machine">
+          <div>
+            <h2>Check-up packages</h2>
+            <p>Several tests from one visit, at one price.</p>
+            <div class="package">
+              <h3>Executive Health Panel</h3><b>129.00 Taka</b>
+              <p>CBC, HbA1c, Lipid Panel, Thyroid Profile</p>
+            </div>
+            <div class="package">
+              <h3>Basic Wellness Package</h3><b>42.00 Taka</b>
+              <p>CBC, Fasting Glucose</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="section dark-section" id="contact-box">
+          <div class="split">
+            <div>
+              <h2>Ask us before you book</h2>
+              <p>Helpline: +880 1000-238910<br>Mon–Sun, 06:30 – 20:00</p>
+              <p>Email: support@meridianclinical.org</p>
+            </div>
+            <form class="form" id="contact-form">
+              <label>Your email address <input type="email" id="contact-email" required></label>
+              <label>Your question <textarea id="contact-text" rows="3" placeholder="Test preparation, home collection…"
+                  required></textarea></label>
+              <button class="button gold">Send inquiry</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="page" id="page-book" style="display: none">
+        <div class="page-header">
+          <div class="page-title">
+            <h1>Book Home Collection</h1>
+            <p>Select a family member, compare lab prices, and choose a home collection time slot.</p>
+            <button class="button" id="open-prep">Fasting &amp; prep guide</button>
+          </div>
+          <img src="images/blood-draw.jpg" alt="A nurse preparing a patient's arm for a blood test">
+        </div>
+
+        <div class="columns">
+          <div class="stack" id="booking-form">
+
+            <div class="card">
+              <div class="card-title">
+                <h3>1. Patient profile</h3>
+                <button class="link" id="open-family">+ Add family member</button>
+              </div>
+              <div class="choices three" id="family-list">
+                <label class="choice"><input type="radio" name="person" value="Ayesha Rahman (Self)" checked><img
+                    class="avatar" src="images/ayesha.svg" alt="">Ayesha Rahman<span class="small">Self · 38 yrs,
+                    F</span></label>
+                <label class="choice"><input type="radio" name="person" value="Tanvir Rahman (Spouse)"><img
+                    class="avatar" src="images/tanvir.svg" alt="">Tanvir Rahman<span class="small">Spouse · 41 yrs,
+                    M</span></label>
+                <label class="choice"><input type="radio" name="person" value="Maisha Rahman (Daughter)"><img
+                    class="avatar" src="images/maisha.svg" alt="">Maisha Rahman<span class="small">Daughter · 11 yrs,
+                    F</span></label>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-title">
+                <h3>2. Tests &amp; lab comparison</h3>
+                <span class="small">Selected: <span id="chosen-text">CBC, HbA1c, Lipid Panel</span>
+                  <button class="link" id="open-tests">Change</button>
+                </span>
+              </div>
+              <div class="scroll-x">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Diagnostic Lab</th>
+                      <th>Turnaround</th>
+                      <th>Price</th>
+                      <th class="right">Select</th>
+                    </tr>
+                  </thead>
+                  <tbody class="middle" id="labs-table">
+                    <tr>
+                      <td>Shapla PathLab<span class="small fasting-text">10–12 hr fasting required</span></td>
+                      <td id="shapla-hours">24 hrs</td>
+                      <td id="price-shapla">105.00 Taka</td>
+                      <td class="right"><label class="choice tiny"><input type="radio" name="lab" value="Shapla PathLab"
+                            checked><span class="yes">Selected</span><span class="no">Choose</span></label></td>
+                    </tr>
+                    <tr>
+                      <td>Doyel Diagnostics<span class="small fasting-text">10–12 hr fasting required</span></td>
+                      <td>18 hrs</td>
+                      <td id="price-doyel">118.00 Taka</td>
+                      <td class="right"><label class="choice tiny"><input type="radio" name="lab"
+                            value="Doyel Diagnostics"><span class="yes">Selected</span><span
+                            class="no">Choose</span></label></td>
+                    </tr>
+                    <tr>
+                      <td>Jonaki Lab<span class="small fasting-text">10–12 hr fasting required</span></td>
+                      <td>36 hrs</td>
+                      <td id="price-jonaki">98.00 Taka</td>
+                      <td class="right"><label class="choice tiny"><input type="radio" name="lab"
+                            value="Jonaki Lab"><span class="yes">Selected</span><span class="no">Choose</span></label>
+                      </td>
+                    </tr>
+                    <tr class="hidden" id="shimul-row">
+                      <td>Shimul Clinical Lab<span class="small fasting-text">10–12 hr fasting required</span></td>
+                      <td>24 hrs</td>
+                      <td id="price-shimul">101.00 Taka</td>
+                      <td class="right"><label class="choice tiny"><input type="radio" name="lab"
+                            value="Shimul Clinical Lab"><span class="yes">Selected</span><span
+                            class="no">Choose</span></label></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="card">
+              <h3 class="line-below">3. Address &amp; collection slot</h3>
+              <div class="two">
+                <label>Home collection address
+                  <input type="text" id="book-address" value="House 42, Road 7, Dhanmondi">
+                </label>
+                <label>Collection date
+                  <input type="date" id="book-date" value="2026-12-03">
+                </label>
+              </div>
+              <span class="small">Select time slot (Morning fasting slots recommended)</span>
+              <div class="choices four line-below" id="slot-list">
+                <label class="choice center"><input type="radio" name="slot" value="07:00 – 08:00" checked>07:00 –
+                  08:00</label>
+                <label class="choice center"><input type="radio" name="slot" value="08:30 – 09:30">08:30 – 09:30</label>
+                <label class="choice center"><input type="radio" name="slot" value="10:00 – 11:00">10:00 – 11:00</label>
+                <label class="choice center"><input type="radio" name="slot" value="16:00 – 17:00">16:00 – 17:00</label>
+              </div>
+              <div class="row">
+                <div>
+                  <span class="small dark">Doctor's prescription (optional)</span>
+                  <span class="small" id="prescription-name">PDF or image, max 5 MB</span>
+                </div>
+                <input class="file-input" type="file" id="prescription-file" accept=".pdf,image/*">
+                <label class="button" for="prescription-file">
+                  <svg class="icon primary-text">
+                    <use href="#upload"></use>
+                  </svg> Attach prescription
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <h2 class="line-below">Booking summary</h2>
+            <div class="row"><span class="small">Patient</span><span id="sum-patient">Ayesha Rahman (Self)</span></div>
+            <div class="row"><span class="small">Selected lab</span><span id="sum-lab">Shapla PathLab</span></div>
+            <div class="row line-below"><span class="small">Date &amp; slot</span><span id="sum-date">Dec 03, 2026 ·
+                07:00 – 08:00</span></div>
+            <div class="row"><span class="small">Tests (<span id="sum-tests">CBC, HbA1c, Lipid Panel</span>)</span><span
+                id="sum-price">105.00 Taka</span></div>
+            <div class="row line-below thin"><span class="small">Home collection charge</span><span
+                id="sum-charge">10.00 Taka</span></div>
+            <div class="row line-below">
+              <h3>Total payable</h3><strong class="total" id="sum-total">115.00 Taka</strong>
+            </div>
+            <label>Online payment method (Demo)
+              <select id="pay-method">
+                <option>Debit / Credit Card (•••• 4242)</option>
+                <option>Mobile Banking (Demo)</option>
+                <option>Net Banking (Demo)</option>
+              </select>
+            </label>
+            <button class="button primary full" id="pay-button">Pay 115.00 Taka &amp; confirm booking</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="page" id="page-tracker" style="display: none">
+        <div class="page-header">
+          <div class="page-title">
+            <h1>Sample Tracker &amp; Report History</h1>
+            <p>Track any active sample by its unique ID and download past test reports or invoices for each family
+              member.</p>
+            <form class="row" id="track-form">
+              <input class="mono" type="text" id="track-input" value="SMP-2026-8412" aria-label="Sample ID">
+              <button class="button primary">Track sample</button>
+            </form>
+          </div>
+          <img src="images/blood-tube.jpg" alt="A gloved hand holding a blood sample tube">
+        </div>
+
+        <div class="card" id="track-box">
+          <div class="row line-below">
+            <div>
+              <span class="mono primary-text" id="track-id">SMP-2026-8412</span> <span class="badge processing"
+                id="track-badge">Processing</span>
+              <h3 id="track-title">Ayesha Rahman (Self) · CBC, HbA1c, Lipid Panel</h3>
+            </div>
+            <span class="small" id="track-info">Shapla PathLab · Collector: Mahmud Hasan · OTP 4829 Verified</span>
+            <span class="hidden" id="new-sample-lab"></span>
+          </div>
+          <div class="choices four" id="track-steps">
+            <div class="choice soft" id="track-step-0"><span class="small">1. Sample collected</span><span
+                id="track-time-0">Dec 02 · 08:12 AM</span></div>
+            <div class="choice soft" id="track-step-1"><span class="small">2. Received at lab</span><span
+                id="track-time-1">Dec 02 · 09:40 AM</span></div>
+            <div class="choice strong" id="track-step-2"><span class="small">3. Processing</span><span
+                id="track-time-2">In analyzer · Est. 24 hrs</span></div>
+            <div class="choice" id="track-step-3"><span class="small">4. Report ready</span><span
+                id="track-time-3">Pending lab sign-off</span></div>
+          </div>
+        </div>
+
+        <div class="columns tracker-columns">
+          <div id="history-box">
+            <div class="tabs-row">
+              <h3>Family test report history</h3>
+              <div class="tabs" id="history-tabs">
+                <label class="tab"><input type="radio" name="history-table" value="" checked>All (<span
+                    id="tab-reports">4</span>)</label>
+                <label class="tab"><input type="radio" name="history-table" value="Ayesha Rahman">Ayesha (Self)</label>
+                <label class="tab"><input type="radio" name="history-table" value="Tanvir Rahman">Tanvir
+                  (Spouse)</label>
+                <label class="tab"><input type="radio" name="history-table" value="Maisha Rahman">Maisha
+                  (Daughter)</label>
+              </div>
+            </div>
+            <div class="table-box">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Sample ID</th>
+                    <th>Family Member &amp; Tests</th>
+                    <th>Lab</th>
+                    <th class="right">Downloads</th>
+                  </tr>
+                </thead>
+                <tbody id="history-table">
+                  <tr>
+                    <td><span class="mono id-text">SMP-2026-7910</span><span class="small">Nov 14, 2026</span></td>
+                    <td>Ayesha Rahman (Self)<span class="small">Thyroid TSH, Vitamin D</span></td>
+                    <td>Shapla PathLab</td>
+                    <td class="right nowrap"><button class="link report-button">Report PDF</button><button
+                        class="link grey invoice-button">Invoice PDF</button></td>
+                  </tr>
+                  <tr>
+                    <td><span class="mono id-text">SMP-2026-7642</span><span class="small">Oct 28, 2026</span></td>
+                    <td>Tanvir Rahman (Spouse)<span class="small">Executive Health Panel</span></td>
+                    <td>Doyel Diagnostics</td>
+                    <td class="right nowrap"><button class="link report-button">Report PDF</button><button
+                        class="link grey invoice-button">Invoice PDF</button></td>
+                  </tr>
+                  <tr>
+                    <td><span class="mono id-text">SMP-2026-7315</span><span class="small">Sep 19, 2026</span></td>
+                    <td>Maisha Rahman (Daughter)<span class="small">Complete Blood Count (CBC)</span></td>
+                    <td>Shapla PathLab</td>
+                    <td class="right nowrap"><button class="link report-button">Report PDF</button><button
+                        class="link grey invoice-button">Invoice PDF</button></td>
+                  </tr>
+                  <tr>
+                    <td><span class="mono id-text">SMP-2026-6801</span><span class="small">Aug 05, 2026</span></td>
+                    <td>Ayesha Rahman (Self)<span class="small">Fasting Glucose, Lipid Panel</span></td>
+                    <td>Jonaki Lab</td>
+                    <td class="right nowrap"><button class="link report-button">Report PDF</button><button
+                        class="link grey invoice-button">Invoice PDF</button></td>
+                  </tr>
+                  <tr class="hidden" id="report-row-4">
+                    <td><span class="mono id-text" id="report-id-4"></span><span class="small"
+                        id="report-date-4"></span></td>
+                    <td><span id="report-patient-4"></span><span class="small" id="report-tests-4"></span></td>
+                    <td>Shapla PathLab</td>
+                    <td class="right nowrap"><button class="link report-button">Report PDF</button><button
+                        class="link grey invoice-button">Invoice PDF</button></td>
+                  </tr>
+                  <tr class="hidden" id="report-row-5">
+                    <td><span class="mono id-text" id="report-id-5"></span><span class="small"
+                        id="report-date-5"></span></td>
+                    <td><span id="report-patient-5"></span><span class="small" id="report-tests-5"></span></td>
+                    <td>Shapla PathLab</td>
+                    <td class="right nowrap"><button class="link report-button">Report PDF</button><button
+                        class="link grey invoice-button">Invoice PDF</button></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="card" id="patient-chat-box">
+            <div class="card-title">
+              <h3>Chat with lab</h3>
+              <span class="small primary-text">Shapla PathLab</span>
+            </div>
+            <div class="chat" id="patient-chat">
+              <span class="small">Ayesha Rahman · 09:05</span>
+              <p>Thank you. Will the HbA1c report be available by tomorrow morning?</p>
+              <span class="small primary-text">Shapla PathLab · 09:14</span>
+              <p>Yes, your sample is in processing. The signed PDF will be uploaded by 08:00 AM tomorrow.</p>
+            </div>
+            <form class="chat-form" id="patient-chat-form">
+              <input type="text" id="patient-message" placeholder="Write a message to lab…" aria-label="Message to lab"
+                required>
+              <button class="button primary">Send</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="page" id="page-orders" style="display: none">
+        <div class="page-header">
+          <div class="page-title">
+            <h1>Orders &amp; Sample Tracking</h1>
+            <p>Approve home collection requests, assign collectors, update sample stages, and upload signed reports.</p>
+            <div class="header-tools">
+              <label class="search">
+                <svg class="icon">
+                  <use href="#search"></use>
+                </svg>
+                <input type="search" id="order-search" placeholder="Track Sample ID (e.g. SMP-2026-8412)"
+                  aria-label="Track Sample ID">
+              </label>
+              <button class="button" id="daily-log">Export daily log</button>
+            </div>
+          </div>
+          <img src="images/lab-tubes.jpg" alt="Gloved hands placing a sample tube into a lab machine">
+        </div>
+
+        <div class="stats">
+          <div class="card"><span class="small">Pending approval</span><b id="stat-pending">4</b><span class="small">2
+              morning fasting slots</span></div>
+          <div class="card"><span class="small">In transit / Collected</span><b id="stat-transit">7</b><span
+              class="small">3 collectors on route</span></div>
+          <div class="card"><span class="small">Processing at lab</span><b id="stat-processing">5</b><span
+              class="small">Avg turnaround 18 hrs</span></div>
+          <div class="card"><span class="small">Reports ready today</span><b id="stat-ready">19</b><span
+              class="small">All invoices issued</span></div>
+        </div>
+
+        <div class="columns">
+          <div>
+            <div class="tabs-row">
+              <div class="tabs" id="order-tabs">
+                <label class="tab"><input type="radio" name="orders-table" value="" checked>All (<span
+                    id="tab-orders">6</span>)</label>
+                <label class="tab"><input type="radio" name="orders-table" value="Pending">Pending (<span
+                    id="tab-pending">2</span>)</label>
+                <label class="tab"><input type="radio" name="orders-table" value="Collected">Collected (<span
+                    id="tab-collected">1</span>)</label>
+                <label class="tab"><input type="radio" name="orders-table" value="Processing">Processing (<span
+                    id="tab-processing">2</span>)</label>
+                <label class="tab"><input type="radio" name="orders-table" value="Report ready">Report ready (<span
+                    id="tab-ready">1</span>)</label>
+              </div>
+            </div>
+            <div class="table-box">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Sample ID</th>
+                    <th>Patient &amp; Tests</th>
+                    <th>Slot</th>
+                    <th>Stage</th>
+                  </tr>
+                </thead>
+                <tbody id="orders-table">
+                  <tr class="clickable chosen">
+                    <td><button class="id-button">SMP-2026-8412</button></td>
+                    <td>Ayesha Rahman<span class="small">CBC, HbA1c, Lipid Panel</span></td>
+                    <td><span id="order-slot-0">07:30 – 08:30</span><span class="small" id="order-collector-0">Mahmud
+                        Hasan</span></td>
+                    <td><span class="badge processing" id="order-status-0">Processing</span></td>
+                  </tr>
+                  <tr class="clickable">
+                    <td><button class="id-button">SMP-2026-8415</button></td>
+                    <td>Abdul Karim<span class="small">Executive Health Panel</span></td>
+                    <td><span id="order-slot-1">09:00 – 10:00</span><span class="small"
+                        id="order-collector-1">Unassigned</span></td>
+                    <td><span class="badge pending" id="order-status-1">Pending</span></td>
+                  </tr>
+                  <tr class="clickable">
+                    <td><button class="id-button">SMP-2026-8416</button></td>
+                    <td>Nusrat Jahan<span class="small">Thyroid TSH, Vitamin D</span></td>
+                    <td><span id="order-slot-2">10:30 – 11:30</span><span class="small"
+                        id="order-collector-2">Unassigned</span></td>
+                    <td><span class="badge pending" id="order-status-2">Pending</span></td>
+                  </tr>
+                  <tr class="clickable">
+                    <td><button class="id-button">SMP-2026-8409</button></td>
+                    <td>Rafiqul Islam<span class="small">Renal Function, Glucose</span></td>
+                    <td><span id="order-slot-3">07:00 – 08:00</span><span class="small" id="order-collector-3">Priya
+                        Saha</span></td>
+                    <td><span class="badge collected" id="order-status-3">Collected</span></td>
+                  </tr>
+                  <tr class="clickable">
+                    <td><button class="id-button">SMP-2026-8404</button></td>
+                    <td>Farzana Akter<span class="small">Liver Panel, CRP</span></td>
+                    <td><span id="order-slot-4">Yesterday · 16:00</span><span class="small"
+                        id="order-collector-4">Mahmud Hasan</span></td>
+                    <td><span class="badge processing" id="order-status-4">Processing</span></td>
+                  </tr>
+                  <tr class="clickable">
+                    <td><button class="id-button">SMP-2026-8398</button></td>
+                    <td>Sharmin Sultana<span class="small">Complete Blood Count (CBC)</span></td>
+                    <td><span id="order-slot-5">Yesterday · 11:00</span><span class="small" id="order-collector-5">Priya
+                        Saha</span></td>
+                    <td><span class="badge report ready" id="order-status-5">Report ready</span></td>
+                  </tr>
+                  <tr class="clickable hidden" id="order-row-6">
+                    <td><button class="id-button">SMP-2026-8420</button></td>
+                    <td><span id="order-patient-6"></span><span class="small" id="order-tests-6"></span></td>
+                    <td><span id="order-slot-6"></span><span class="small" id="order-collector-6"></span></td>
+                    <td><span class="badge" id="order-status-6"></span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="card roomy">
+            <div class="part">
+              <span class="mono primary-text" id="order-id">SMP-2026-8412</span> <span class="badge processing"
+                id="order-badge">Processing</span>
+              <h2 id="order-name">Ayesha Rahman</h2>
+              <span class="small" id="order-info">House 42, Dhanmondi · Fasting · Slot 07:30 – 08:30 · 115.00 Taka
+                Paid</span>
+            </div>
+            <div class="part">
+              <span class="small">Ordered tests &amp; turnaround</span>
+              <p class="text" id="order-tests">Complete Blood Count (CBC), HbA1c, Lipid Panel · Est. delivery 24 hrs</p>
+            </div>
+            <div class="part">
+              <div class="row"><span class="small">Sample stage</span><span class="small">Click to update</span></div>
+              <div class="choices two-tight" id="stage-buttons">
+                <button class="choice slim soft" id="stage-0">1. Collected</button>
+                <button class="choice slim soft" id="stage-1">2. Received at lab</button>
+                <button class="choice slim strong" id="stage-2">3. Processing</button>
+                <button class="choice slim" id="stage-3">4. Report ready</button>
+              </div>
+            </div>
+            <div class="part">
+              <span class="small">Assigned sample collector &amp; OTP</span>
+              <div class="row">
+                <select id="order-collector" aria-label="Sample collector">
+                  <option value="current" id="current-collector">Mahmud Hasan (OTP 4829 · Verified)</option>
+                  <option>Mahmud Hasan</option>
+                  <option>Priya Saha</option>
+                  <option>Omar Faruk</option>
+                </select>
+                <button class="button" id="open-slot">Reschedule</button>
+              </div>
+              <button class="button primary full" id="approve-button" style="display: none">Approve request</button>
+            </div>
+            <div class="part">
+              <span class="small">Report &amp; billing</span>
+              <input class="file-input" type="file" id="report-file" accept=".pdf">
+              <label class="button primary stacked-button" for="report-file">
+                <svg class="icon">
+                  <use href="#upload"></use>
+                </svg> Upload test report
+              </label>
+              <button class="button stacked-button" id="invoice-button">
+                <svg class="icon primary-text">
+                  <use href="#pdf"></use>
+                </svg> Generate invoice PDF
+              </button>
+              <span class="small" id="report-note">No report PDF attached yet. Uploading marks stage as Report
+                ready.</span>
+            </div>
+            <div class="part" id="lab-chat-box">
+              <div class="row"><span class="small">Messages (Patient &amp; Collector)</span><span
+                  class="small primary-text" id="lab-chat-name">Ayesha Rahman</span></div>
+              <div class="chat" id="lab-chat">
+                <span class="small">Mahmud Hasan (Collector) · 08:12</span>
+                <p>Sample collected with OTP 4829. Handed over at Shapla PathLab intake.</p>
+                <span class="small">Ayesha Rahman (Patient) · 09:05</span>
+                <p>Thank you. Will the HbA1c report be available by tomorrow morning?</p>
+                <span class="small primary-text">Shapla PathLab · 09:14</span>
+                <p>Yes, your sample is in processing. The signed PDF will be uploaded by 08:00 AM tomorrow.</p>
+              </div>
+              <form class="chat-form" id="lab-chat-form">
+                <input type="text" id="lab-message" placeholder="Reply to patient or collector…"
+                  aria-label="Reply to patient or collector" required>
+                <button class="button primary">Send</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="page" id="page-profile" style="display: none">
+        <div class="page-header">
+          <div class="page-title">
+            <h1>Lab Profile &amp; Services</h1>
+            <p>Manage your test list, prices, report delivery time, health packages, collectors, and invoices.</p>
+          </div>
+          <img src="images/analyzer.jpg" alt="Sample tubes in a lab analyzer">
+        </div>
+
+        <div class="columns">
+          <div class="stack">
+            <div class="card" id="lab-tests-box">
+              <h3 class="line-below">Tests &amp; prices</h3>
+              <div class="scroll-x">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Test</th>
+                      <th>Category</th>
+                      <th>Delivery</th>
+                      <th class="right">Price</th>
+                    </tr>
+                  </thead>
+                  <tbody id="lab-tests-table">
+                    <tr>
+                      <td>Lipid Panel (Cholesterol)</td>
+                      <td>Biochemistry</td>
+                      <td>18 hrs</td>
+                      <td>38.00 Taka</td>
+                    </tr>
+                    <tr>
+                      <td>Complete Blood Count (CBC)</td>
+                      <td>Hematology</td>
+                      <td>12 hrs</td>
+                      <td>28.00 Taka</td>
+                    </tr>
+                    <tr>
+                      <td>HbA1c (Glycated Hemoglobin)</td>
+                      <td>Biochemistry</td>
+                      <td>18 hrs</td>
+                      <td>35.00 Taka</td>
+                    </tr>
+                    <tr>
+                      <td>Thyroid Profile (TSH, T3, T4)</td>
+                      <td>Hormone</td>
+                      <td>24 hrs</td>
+                      <td>42.00 Taka</td>
+                    </tr>
+                    <tr>
+                      <td>Fasting Blood Glucose</td>
+                      <td>Biochemistry</td>
+                      <td>12 hrs</td>
+                      <td>18.00 Taka</td>
+                    </tr>
+                    <tr>
+                      <td>Urine Culture &amp; Sensitivity</td>
+                      <td>Microbiology</td>
+                      <td>48 hrs</td>
+                      <td>45.00 Taka</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <form class="form four-fields" id="test-form">
+                <label>Test name <input type="text" id="test-name" pattern=".*\S.*" required></label>
+                <label>Category <select id="test-category">
+                    <option>Hematology</option>
+                    <option>Biochemistry</option>
+                    <option>Hormone</option>
+                    <option>Microbiology</option>
+                  </select></label>
+                <label>Hours <input type="number" id="test-hours" min="1" required></label>
+                <label>Price (Taka) <input type="number" id="test-price" min="1" required></label>
+                <button class="button">Add test</button>
+              </form>
+            </div>
+
+            <div class="card" id="invoices-box">
+              <h3 class="line-below">Invoices &amp; reports</h3>
+              <div class="scroll-x">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Sample ID</th>
+                      <th>Patient</th>
+                      <th>Amount</th>
+                      <th class="right">Downloads</th>
+                    </tr>
+                  </thead>
+                  <tbody id="invoices-table">
+                    <tr>
+                      <td><span class="mono id-text">SMP-2026-8412</span></td>
+                      <td>Ayesha Rahman</td>
+                      <td>115.00 Taka</td>
+                      <td class="right"><button class="link order-invoice">Invoice PDF</button><span class="small"
+                          id="invoice-report-0">No report yet</span></td>
+                    </tr>
+                    <tr>
+                      <td><span class="mono id-text">SMP-2026-8415</span></td>
+                      <td>Abdul Karim</td>
+                      <td>143.00 Taka</td>
+                      <td class="right"><button class="link order-invoice">Invoice PDF</button><span class="small"
+                          id="invoice-report-1">No report yet</span></td>
+                    </tr>
+                    <tr>
+                      <td><span class="mono id-text">SMP-2026-8416</span></td>
+                      <td>Nusrat Jahan</td>
+                      <td>82.00 Taka</td>
+                      <td class="right"><button class="link order-invoice">Invoice PDF</button><span class="small"
+                          id="invoice-report-2">No report yet</span></td>
+                    </tr>
+                    <tr>
+                      <td><span class="mono id-text">SMP-2026-8409</span></td>
+                      <td>Rafiqul Islam</td>
+                      <td>58.00 Taka</td>
+                      <td class="right"><button class="link order-invoice">Invoice PDF</button><span class="small"
+                          id="invoice-report-3">No report yet</span></td>
+                    </tr>
+                    <tr>
+                      <td><span class="mono id-text">SMP-2026-8404</span></td>
+                      <td>Farzana Akter</td>
+                      <td>71.00 Taka</td>
+                      <td class="right"><button class="link order-invoice">Invoice PDF</button><span class="small"
+                          id="invoice-report-4">No report yet</span></td>
+                    </tr>
+                    <tr>
+                      <td><span class="mono id-text">SMP-2026-8398</span></td>
+                      <td>Sharmin Sultana</td>
+                      <td>42.00 Taka</td>
+                      <td class="right"><button class="link order-invoice">Invoice PDF</button><span class="small"
+                          id="invoice-report-5">Report ready</span></td>
+                    </tr>
+                    <tr class="hidden" id="invoice-row-6">
+                      <td><span class="mono id-text">SMP-2026-8420</span></td>
+                      <td id="invoice-patient-6"></td>
+                      <td id="invoice-price-6"></td>
+                      <td class="right"><button class="link order-invoice">Invoice PDF</button><span class="small"
+                          id="invoice-report-6">No report yet</span></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <div class="stack">
+            <div class="card" id="lab-info-box">
+              <img class="lab-picture" src="images/culture.jpg"
+                alt="A lab worker handling a culture dish next to sample tubes">
+              <h3 class="line-below">Shapla PathLab</h3>
+              <form class="form" id="profile-form">
+                <label>Address <input type="text" id="lab-address" value="18 Green Road, Dhaka" required></label>
+                <label>Open hours <input type="text" id="lab-open" value="07:00 – 20:00" required></label>
+                <label>Report delivery time (hours) <input type="number" id="lab-hours" value="24" min="1"
+                    required></label>
+                <button class="button primary">Save profile</button>
+              </form>
+            </div>
+
+            <div class="card" id="packages-box">
+              <h3 class="line-below">Health check-up packages</h3>
+              <table class="plain">
+                <tbody id="packages-table">
+                  <tr>
+                    <td>Executive Health Panel<span class="small">CBC, HbA1c, Lipid Panel, Thyroid Profile</span></td>
+                    <td>129.00 Taka</td>
+                  </tr>
+                  <tr>
+                    <td>Basic Wellness Package<span class="small">CBC, Fasting Glucose</span></td>
+                    <td>42.00 Taka</td>
+                  </tr>
+                </tbody>
+              </table>
+              <form class="form" id="package-form">
+                <label>Package name <input type="text" id="package-name" pattern=".*\S.*" required></label>
+                <label>Tests inside <input type="text" id="package-tests" pattern=".*\S.*" placeholder="CBC, HbA1c"
+                    required></label>
+                <label>Price (Taka) <input type="number" id="package-price" min="1" required></label>
+                <button class="button">Add package</button>
+              </form>
+            </div>
+
+            <div class="card" id="collectors-box">
+              <h3 class="line-below">Sample collectors</h3>
+              <div id="collectors-list">
+                <div class="list-item"><img class="avatar" src="images/mahmud.svg" alt="">
+                  <div class="row"><span>Mahmud Hasan</span><strong>+880 1000-238921</strong></div><span
+                    class="small">North &amp; Central Zone</span>
+                </div>
+                <div class="list-item"><img class="avatar" src="images/priya.svg" alt="">
+                  <div class="row"><span>Priya Saha</span><strong>+880 1000-238922</strong></div><span
+                    class="small">East Zone</span>
+                </div>
+                <div class="list-item"><img class="avatar" src="images/omar.svg" alt="">
+                  <div class="row"><span>Omar Faruk</span><strong>+880 1000-238923</strong></div><span
+                    class="small">South Zone</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="page" id="page-visits" style="display: none">
+        <div class="page-header">
+          <div class="page-title">
+            <h1>Assigned Collection Visits</h1>
+            <p>Today, Dec 02, 2026 · Update visit status, verify patient OTP, label sample IDs, and confirm lab
+              handover.</p>
+            <button class="button" id="handover-all">Confirm all handovers</button>
+          </div>
+          <img src="images/collect.jpg" alt="A blood sample being taken from a woman's arm">
+        </div>
+
+        <div class="stats">
+          <div class="card"><span class="small">Assigned today</span><b id="visit-total">5</b><span class="small">North
+              &amp; Central Zone</span></div>
+          <div class="card"><span class="small">On the way</span><b id="visit-way">1</b><span class="small"
+              id="visit-way-note">Next slot 08:30 – 09:30</span></div>
+          <div class="card"><span class="small">Samples collected</span><b id="visit-collected">2</b><span class="small"
+              id="visit-collected-note">1 pending lab handover</span></div>
+          <div class="card"><span class="small">Failed visits</span><b id="visit-failed">1</b><span class="small"
+              id="visit-failed-note">Not fasting (rescheduled)</span></div>
+        </div>
+
+        <div class="columns">
+          <div>
+            <div class="tabs-row">
+              <div class="tabs" id="visit-tabs">
+                <label class="tab"><input type="radio" name="visits-table" value="" checked>All (<span
+                    id="tab-visits">5</span>)</label>
+                <label class="tab"><input type="radio" name="visits-table" value="Assigned">Assigned (<span
+                    id="tab-assigned">1</span>)</label>
+                <label class="tab"><input type="radio" name="visits-table" value="On the way">On the way (<span
+                    id="tab-way">1</span>)</label>
+                <label class="tab"><input type="radio" name="visits-table" value="Collected">Collected (<span
+                    id="tab-taken">2</span>)</label>
+                <label class="tab"><input type="radio" name="visits-table" value="Failed">Failed (<span
+                    id="tab-failed">1</span>)</label>
+              </div>
+            </div>
+            <div class="table-box">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Sample ID</th>
+                    <th>Patient &amp; Address</th>
+                    <th>Slot</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody id="visits-table">
+                  <tr class="clickable chosen">
+                    <td><button class="id-button">SMP-2026-8418</button></td>
+                    <td>Abdul Karim<span class="small">House 118, Mirpur 10 · <span
+                          id="visit-note-0">Fasting</span></span></td>
+                    <td class="slot-cell">08:30 – 09:30</td>
+                    <td><span class="badge on the way" id="visit-status-0">On the way</span></td>
+                  </tr>
+                  <tr class="clickable">
+                    <td><button class="id-button">SMP-2026-8419</button></td>
+                    <td>Nusrat Jahan<span class="small">House 9, Uttara · <span
+                          id="visit-note-1">Non-fasting</span></span></td>
+                    <td class="slot-cell">10:30 – 11:30</td>
+                    <td><span class="badge assigned" id="visit-status-1">Assigned</span></td>
+                  </tr>
+                  <tr class="clickable">
+                    <td><button class="id-button">SMP-2026-8412</button></td>
+                    <td>Ayesha Rahman<span class="small">House 42, Dhanmondi · <span id="visit-note-2">Handed
+                          over</span></span></td>
+                    <td class="slot-cell">07:30 – 08:30</td>
+                    <td><span class="badge collected" id="visit-status-2">Collected</span></td>
+                  </tr>
+                  <tr class="clickable">
+                    <td><button class="id-button">SMP-2026-8411</button></td>
+                    <td>Rafiqul Islam<span class="small">House 305, Mohammadpur · <span id="visit-note-3">Ready for
+                          handover</span></span></td>
+                    <td class="slot-cell">07:00 – 08:00</td>
+                    <td><span class="badge collected" id="visit-status-3">Collected</span></td>
+                  </tr>
+                  <tr class="clickable">
+                    <td><button class="id-button">SMP-2026-8407</button></td>
+                    <td>Jahangir Alam<span class="small">House 88, Bashundhara · <span id="visit-note-4">Not
+                          fasting</span></span></td>
+                    <td class="slot-cell">06:30 – 07:30</td>
+                    <td><span class="badge failed" id="visit-status-4">Failed</span></td>
+                  </tr>
+                  <tr class="clickable hidden" id="visit-row-5">
+                    <td><button class="id-button">SMP-2026-8415</button></td>
+                    <td><span id="visit-patient-5"></span><span class="small"><span id="visit-address-5"></span> · <span
+                          id="visit-note-5"></span></span></td>
+                    <td class="slot-cell" id="visit-slot-5"></td>
+                    <td><span class="badge" id="visit-status-5"></span></td>
+                  </tr>
+                  <tr class="clickable hidden" id="visit-row-6">
+                    <td><button class="id-button">SMP-2026-8416</button></td>
+                    <td><span id="visit-patient-6"></span><span class="small"><span id="visit-address-6"></span> · <span
+                          id="visit-note-6"></span></span></td>
+                    <td class="slot-cell" id="visit-slot-6"></td>
+                    <td><span class="badge" id="visit-status-6"></span></td>
+                  </tr>
+                  <tr class="clickable hidden" id="visit-row-7">
+                    <td><button class="id-button">SMP-2026-8420</button></td>
+                    <td><span id="visit-patient-7"></span><span class="small"><span id="visit-address-7"></span> · <span
+                          id="visit-note-7"></span></span></td>
+                    <td class="slot-cell" id="visit-slot-7"></td>
+                    <td><span class="badge" id="visit-status-7"></span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="part">
+              <span class="mono primary-text" id="visit-id">SMP-2026-8418</span> <span class="badge on the way"
+                id="visit-badge">On the way</span>
+              <h2 id="visit-name">Abdul Karim</h2>
+              <span class="small" id="visit-info">House 118, Mirpur 10 · Fasting required · Slot 08:30 – 09:30</span>
+            </div>
+            <div class="part">
+              <span class="small">Update visit status</span>
+              <div class="choices three-tight" id="visit-buttons">
+                <button class="choice slim soft" id="visit-step-0">Assigned</button>
+                <button class="choice slim strong" id="visit-step-1">On the way</button>
+                <button class="choice slim" id="visit-step-2">Collected</button>
+              </div>
+            </div>
+            <div class="part">
+              <span class="small">Verify patient OTP &amp; label sample</span>
+              <form class="row otp-row" id="otp-form">
+                <input class="mono" type="text" id="otp-input" placeholder="4-digit OTP" aria-label="4-digit OTP"
+                  maxlength="4" inputmode="numeric" required>
+                <button class="button primary">Verify OTP &amp; collect</button>
+              </form>
+              <span class="small" id="tube-label">Tube label: SMP-2026-8418 · Shapla PathLab</span>
+            </div>
+            <div class="part" id="handover-box">
+              <span class="small">Handover or report failed visit</span>
+              <div class="row">
+                <button class="button" id="handover-button">Confirm lab handover</button>
+                <select id="fail-reason" aria-label="Report failed visit">
+                  <option value="">Report failed visit…</option>
+                  <option>Patient unavailable</option>
+                  <option>Not fasting</option>
+                </select>
+              </div>
+            </div>
+            <div class="part" id="collector-chat-box">
+              <div class="row"><span class="small">Chat with Patient &amp; Lab</span><span
+                  class="small primary-text">Shapla PathLab</span></div>
+              <div class="chat" id="collector-chat">
+                <span class="small">Abdul Karim (Patient) · 08:15</span>
+                <p>Gate code is 204#. Fasting since 9 PM last night.</p>
+              </div>
+              <form class="chat-form" id="collector-chat-form">
+                <input type="text" id="collector-message" placeholder="Message patient or lab…"
+                  aria-label="Message patient or lab" required>
+                <button class="button primary">Send</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="page" id="page-admin" style="display: none">
+        <div class="page-header">
+          <div class="page-title">
+            <h1>Admin Operations &amp; Approvals</h1>
+            <p>Approve lab, collector, and patient accounts, manage test categories, and configure collection rules.</p>
+            <button class="button" id="monthly-pdf">
+              <svg class="icon primary-text">
+                <use href="#pdf"></use>
+              </svg> Generate monthly PDF
+            </button>
+          </div>
+          <img src="images/results.jpg" alt="A lab result sheet on a clipboard">
+        </div>
+
+        <div class="stats">
+          <div class="card"><span class="small">Monthly bookings</span><b id="admin-bookings">1,284</b><span
+              class="small">94.2% completed on time</span></div>
+          <div class="card"><span class="small">Avg report turnaround</span><b>18.4h</b><span class="small">Across 14
+              partner labs</span></div>
+          <div class="card"><span class="small">Pending approvals</span><b id="admin-pending">4</b><span
+              class="small">Labs, collectors &amp; patients</span></div>
+          <div class="card"><span class="small">Active test categories</span><b id="admin-categories">4</b><span
+              class="small">68 standardized tests</span></div>
+        </div>
+
+        <div class="columns">
+          <div class="stack">
+            <div id="approvals-box">
+              <div class="tabs-row">
+                <h3>Account approvals</h3>
+                <div class="tabs" id="admin-tabs">
+                  <label class="tab"><input type="radio" name="accounts-table" value="" checked>All (<span
+                      id="tab-accounts">4</span>)</label>
+                  <label class="tab"><input type="radio" name="accounts-table" value="Diagnostic Lab">Labs</label>
+                  <label class="tab"><input type="radio" name="accounts-table" value="Collector">Collectors</label>
+                  <label class="tab"><input type="radio" name="accounts-table" value="Patient">Patients</label>
+                </div>
+              </div>
+              <div class="table-box">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Applicant</th>
+                      <th>Role</th>
+                      <th>Status</th>
+                      <th class="right">Action</th>
+                    </tr>
+                  </thead>
+                  <tbody class="middle" id="accounts-table">
+                    <tr>
+                      <td>Shimul Clinical Lab<span class="small">License #CL-9042 · DGHS Verified</span></td>
+                      <td>Diagnostic Lab</td>
+                      <td><span class="badge pending" id="account-status-0">Pending</span></td>
+                      <td class="right"><button class="link approve-account">Approve</button><span class="small"
+                          id="account-active-0" style="display: none">Active</span></td>
+                    </tr>
+                    <tr>
+                      <td>Sabbir Hossain<span class="small">Phlebotomy Cert #PH-318</span></td>
+                      <td>Collector</td>
+                      <td><span class="badge pending" id="account-status-1">Pending</span></td>
+                      <td class="right"><button class="link approve-account">Approve</button><span class="small"
+                          id="account-active-1" style="display: none">Active</span></td>
+                    </tr>
+                    <tr>
+                      <td>Mitali Das<span class="small">ID verified · Central Zone</span></td>
+                      <td>Patient</td>
+                      <td><span class="badge pending" id="account-status-2">Pending</span></td>
+                      <td class="right"><button class="link approve-account">Approve</button><span class="small"
+                          id="account-active-2" style="display: none">Active</span></td>
+                    </tr>
+                    <tr>
+                      <td>Shapla PathLab<span class="small">License #CL-2201 · Active</span></td>
+                      <td>Diagnostic Lab</td>
+                      <td><span class="badge approved">Approved</span></td>
+                      <td class="right"><span class="small">Active</span></td>
+                    </tr>
+                    <tr class="hidden" id="new-account">
+                      <td><span id="new-account-name"></span><span class="small" id="new-account-email"></span></td>
+                      <td id="new-account-role"></td>
+                      <td><span class="badge pending" id="account-status-3">Pending</span></td>
+                      <td class="right"><button class="link approve-account">Approve</button><span class="small"
+                          id="account-active-3" style="display: none">Active</span></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="card" id="categories-box">
+              <div class="card-title">
+                <h3>Test categories</h3>
+                <button class="link" id="open-category">+ Add category</button>
+              </div>
+              <div class="choices two-boxes" id="category-list">
+                <label class="category"><span><span>Hematology</span><span class="small">18 tests <span
+                        class="yes">active</span><span class="no">inactive</span></span></span><input type="checkbox"
+                    checked></label>
+                <label class="category"><span><span>Biochemistry</span><span class="small">22 tests <span
+                        class="yes">active</span><span class="no">inactive</span></span></span><input type="checkbox"
+                    checked></label>
+                <label class="category"><span><span>Hormone</span><span class="small">15 tests <span
+                        class="yes">active</span><span class="no">inactive</span></span></span><input type="checkbox"
+                    checked></label>
+                <label class="category"><span><span>Microbiology</span><span class="small">13 tests <span
+                        class="yes">active</span><span class="no">inactive</span></span></span><input type="checkbox"
+                    checked></label>
+              </div>
+            </div>
+          </div>
+
+          <div class="stack">
+            <div class="card" id="rules-box">
+              <h3 class="line-below">Collection charge &amp; commission rules</h3>
+              <form id="rules-form">
+                <div class="two">
+                  <label>Home charge (Taka)
+                    <input class="mono" type="number" id="rule-charge" value="10.00" min="0" step="0.01" required>
+                  </label>
+                  <label>Lab commission (%)
+                    <input class="mono" type="number" id="rule-commission" value="12.0" min="0" max="100" step="0.1"
+                      required>
+                  </label>
+                </div>
+                <div class="row">
+                  <span class="small">Applied to all new bookings</span>
+                  <button class="button">Save rules</button>
+                </div>
+              </form>
+            </div>
+
+            <div class="card" id="campaign-box">
+              <h3 class="line-below">Broadcast campaign &amp; notice</h3>
+              <form class="form" id="notice-form">
+                <label>Notice title
+                  <input type="text" id="campaign-title" value="Winter Preventive Lipid &amp; HbA1c Screening" required>
+                </label>
+                <label>Audience
+                  <select id="campaign-audience">
+                    <option value="patient lab">All Patients &amp; Diagnostic Labs</option>
+                    <option value="patient">All Patients</option>
+                    <option value="lab">All Diagnostic Labs</option>
+                  </select>
+                </label>
+                <label>Message
+                  <textarea id="campaign-text" rows="3"
+                    required>Morning fasting home collection slots are open from 06:30 AM this week with zero extra fee for senior citizens.</textarea>
+                </label>
+                <button class="button primary">Broadcast notice</button>
+                <span class="small" id="campaign-last">Last notice sent Nov 28, 2026 to 1,420 recipients.</span>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <div class="popup" id="signin-popup" style="display: none">
+    <div class="popup-card">
+      <img class="popup-picture" src="images/home-visit.jpg" alt="">
+      <h2 class="line-below">Sign in</h2>
+      <form class="form" id="signin-form">
+        <label>I am a
+          <select id="signin-role">
+            <option value="patient">Patient</option>
+            <option value="lab">Diagnostic Lab</option>
+            <option value="collector">Sample Collector</option>
+            <option value="admin">Admin</option>
+          </select>
+        </label>
+        <label>Email <input type="email" id="signin-email" value="demo@meridian.com" required></label>
+        <label>Password <input type="password" id="signin-password" value="demo1234" required></label>
+        <span class="small">Demo project: any email and password will work.</span>
+        <button class="button primary">Sign in</button>
+        <button class="button cancel" type="button">Cancel</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="popup" id="account-popup" style="display: none">
+    <div class="popup-card">
+      <h2 class="line-below">Create account</h2>
+      <form class="form" id="account-form">
+        <label>Full name or lab name <input type="text" id="account-name" pattern=".*\S.*" required></label>
+        <label>Email <input type="email" id="account-email" required></label>
+        <label>Account type
+          <select id="account-role">
+            <option>Patient</option>
+            <option>Collector</option>
+            <option>Diagnostic Lab</option>
+          </select>
+        </label>
+        <button class="button primary">Send request</button>
+        <button class="button cancel" type="button">Cancel</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="popup" id="family-popup" style="display: none">
+    <div class="popup-card">
+      <h2 class="line-below">Add family member</h2>
+      <form class="form" id="family-form">
+        <label>Full name <input type="text" id="family-name" pattern=".*\S.*" required></label>
+        <label>Relation
+          <select id="family-relation">
+            <option>Son</option>
+            <option>Daughter</option>
+            <option>Father</option>
+            <option>Mother</option>
+            <option>Spouse</option>
+          </select>
+        </label>
+        <label>Age <input type="number" id="family-age" min="0" max="120" required></label>
+        <label>Gender
+          <select id="family-gender">
+            <option value="F">Female</option>
+            <option value="M">Male</option>
+          </select>
+        </label>
+        <button class="button primary">Add member</button>
+        <button class="button cancel" type="button">Cancel</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="popup" id="tests-popup" style="display: none">
+    <div class="popup-card">
+      <h2 class="line-below">Choose tests and packages</h2>
+      <form class="form" id="tests-form">
+        <div class="check-list" id="tests-checks">
+          <label><input type="checkbox" value="CBC" data-price="28" checked>CBC<span>28.00 Taka</span></label>
+          <label><input type="checkbox" value="HbA1c" data-price="35" checked>HbA1c<span>35.00 Taka</span></label>
+          <label><input type="checkbox" value="Lipid Panel" data-price="38" id="check-lipid" checked>Lipid
+            Panel<span>38.00 Taka</span></label>
+          <label><input type="checkbox" value="Thyroid Profile" data-price="42">Thyroid Profile<span>42.00
+              Taka</span></label>
+          <label><input type="checkbox" value="Fasting Glucose" data-price="18" id="check-glucose">Fasting
+            Glucose<span>18.00 Taka</span></label>
+          <label><input type="checkbox" value="Urine Culture" data-price="45">Urine Culture<span>45.00
+              Taka</span></label>
+          <label><input type="checkbox" value="Executive Health Panel" data-price="129" id="check-executive">Executive
+            Health Panel<span>129.00 Taka</span></label>
+          <label><input type="checkbox" value="Basic Wellness Package" data-price="42" id="check-basic">Basic Wellness
+            Package<span>42.00 Taka</span></label>
+        </div>
+        <button class="button primary">Save selection</button>
+        <button class="button cancel" type="button">Cancel</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="popup" id="prep-popup" style="display: none">
+    <div class="popup-card">
+      <h2 class="line-below">Fasting &amp; prep guide</h2>
+      <p class="text">Your tests: <strong id="prep-tests"></strong></p>
+      <p class="text">Fasting: <strong id="prep-fasting"></strong></p>
+      <p class="small">Plain water is permitted. Avoid alcohol and heavy meals for 24 hours before the sample is taken.
+        Continue your medicine unless your doctor says otherwise.</p>
+      <button class="button full cancel">Close</button>
+    </div>
+  </div>
+
+  <div class="popup" id="slot-popup" style="display: none">
+    <div class="popup-card">
+      <h2 class="line-below">Reschedule visit</h2>
+      <form class="form" id="slot-form">
+        <label>New date <input type="date" id="new-date" value="2026-12-03" required></label>
+        <label>New time slot <select id="new-slot">
+            <option>07:00 – 08:00</option>
+            <option>08:30 – 09:30</option>
+            <option>10:00 – 11:00</option>
+            <option>16:00 – 17:00</option>
+          </select></label>
+        <button class="button primary">Save new slot</button>
+        <button class="button cancel" type="button">Cancel</button>
+      </form>
+    </div>
+  </div>
+  <div class="popup" id="category-popup" style="display: none">
+    <div class="popup-card">
+      <h2 class="line-below">Add test category</h2>
+      <form class="form" id="category-form">
+        <label>Category name <input type="text" id="category-name" pattern=".*\S.*" required></label>
+        <button class="button primary">Add category</button>
+        <button class="button cancel" type="button">Cancel</button>
+      </form>
+    </div>
+  </div>
+  <div class="toast" id="message" role="status" style="display: none"></div>
+  <div class="print-area">
+    <h1>Meridian Clinical</h1>
+    <h2 id="print-title"></h2>
+    <p id="print-line-1"></p>
+    <p id="print-line-2"></p>
+    <p id="print-line-3"></p>
+    <table id="print-table"></table>
+    <p>Demo project. This is not a real document.</p>
+  </div>
+  <svg style="display: none">
+    <symbol id="search" viewBox="0 -960 960 960">
+      <path
+        d="M796-121 533-384q-30 26-70 40.5T378-329q-108 0-183-75t-75-181q0-106 75-181t182-75q106 0 180.5 75T632-585q0 43-14 83t-42 75l264 262-44 44ZM377-389q81 0 138-57.5T572-585q0-81-57-138.5T377-781q-82 0-139.5 57.5T180-585q0 81 57.5 138.5T377-389Z" />
+    </symbol>
+    <symbol id="calendar" viewBox="0 -960 960 960">
+      <path
+        d="M433-228 295-365l42-42 96 94 184-184 42 43-226 226ZM180-80q-24 0-42-18t-18-42v-620q0-24 18-42t42-18h65v-60h65v60h340v-60h65v60h65q24 0 42 18t18 42v620q0 24-18 42t-42 18H180Zm0-60h600v-430H180v430Zm0-490h600v-130H180v130Zm0 0v-130 130Z" />
+    </symbol>
+    <symbol id="target" viewBox="0 -960 960 960">
+      <path
+        d="M324-111.5Q251-143 197-197t-85.5-127Q80-397 80-480t31.5-156Q143-709 197-763t127-85.5Q397-880 480-880h30v326q22 9 36 29t14 45q0 33-23.5 56.5T480-400q-33 0-56.5-23.5T400-480q0-25 14-45t36-29v-104q-65 11-107.5 60.5T300-480q0 75 52.5 127.5T480-300q75 0 127.5-52.5T660-480q0-41-16-75t-44-59l43-43q35 33 56 78.5t21 98.5q0 100-70 170t-170 70q-100 0-170-70t-70-170q0-93 60-160.5T450-719v-100q-131 11-220.5 108T140-480q0 142 99 241t241 99q142 0 241-99t99-241q0-74-28.5-137T713-727l43-43q57 55 90.5 129.5T880-480q0 83-31.5 156T763-197q-54 54-127 85.5T480-80q-83 0-156-31.5Z" />
+    </symbol>
+    <symbol id="folder" viewBox="0 -960 960 960">
+      <path
+        d="M439-290h320v-19q0-42-42.5-68.5T599-404q-75 0-117.5 26.5T439-309v19Zm211.5-195.42q21.5-21.42 21.5-51.5t-21.42-51.58q-21.42-21.5-51.5-21.5t-51.58 21.42q-21.5 21.42-21.5 51.5t21.42 51.58q21.42 21.5 51.5 21.5t51.58-21.42ZM140-160q-24 0-42-18.5T80-220v-520q0-23 18-41.5t42-18.5h281l60 60h339q23 0 41.5 18.5T880-680v460q0 23-18.5 41.5T820-160H140Zm0-60h680v-460H456l-60-60H140v520Zm0 0v-520 520Z" />
+    </symbol>
+    <symbol id="chat" viewBox="0 -960 960 960">
+      <path
+        d="M80-80v-740q0-24 18-42t42-18h680q24 0 42 18t18 42v520q0 24-18 42t-42 18H240L80-80Zm134-220h606v-520H140v600l74-80Zm-74 0v-520 520Z" />
+    </symbol>
+    <symbol id="flask" viewBox="0 -960 960 960">
+      <path
+        d="M172-120q-41.78 0-59.39-39T124-230l248-280v-270h-52q-12.75 0-21.37-8.68-8.63-8.67-8.63-21.5 0-12.82 8.63-21.32 8.62-8.5 21.37-8.5h320q12.75 0 21.38 8.68 8.62 8.67 8.62 21.5 0 12.82-8.62 21.32-8.63 8.5-21.38 8.5h-52v270l248 280q29 32 11.39 71T788-120H172Zm-12-60h640L528-488v-292h-96v292L160-180Zm318-300Z" />
+    </symbol>
+    <symbol id="microscope" viewBox="0 -960 960 960">
+      <path
+        d="M200-120v-60h208v-104h-15q-81 0-137-56t-56-137q0-61 35-111t92-70q4-40 35-65t72-22l-21-59 41-14.56L440-856l66-24 14 37 40-14 113 295-43 15 14 37-64 23-14-37-43 16-25-68q-15 17-35.5 24.5t-43.83 6.5Q393-546 371-561t-35-38q-35 17-55.5 49.97Q260-516.07 260-477q0 55.42 38.79 94.21Q337.58-344 393-344h347v60H508v104h252v60H200Zm356-452 53-19-80-206-53 19 80 206Zm-94.5-37.32q14.5-14.33 14.5-35.5 0-21.18-14.32-35.68-14.33-14.5-35.5-14.5-21.18 0-35.68 14.32-14.5 14.33-14.5 35.5 0 21.18 14.32 35.68 14.33 14.5 35.5 14.5 21.18 0 35.68-14.32ZM556-572Zm-130-75Zm2 0Z" />
+    </symbol>
+    <symbol id="walk" viewBox="0 -960 960 960">
+      <path
+        d="m278-40 116-586-101 43v133h-61v-173l192-81q14-6 29.5-7.5T484-710q17 3 29.5 11t20.5 20l42 66q31 48 77.5 75.5T753-510v60q-70-2-123.5-30.5T533-568l-38 152 92 83v293h-60v-240l-108-98-79 338h-62Zm210.5-735.5Q467-797 467-827t21.5-51.5Q510-900 540-900t51.5 21.5Q613-857 613-827t-21.5 51.5Q570-754 540-754t-51.5-21.5Z" />
+    </symbol>
+    <symbol id="receipt" viewBox="0 -960 960 960">
+      <path
+        d="M222-80q-43.75 0-74.37-30.63Q117-141.25 117-185v-125h127v-570l59.8 60 59.8-60 59.8 60 59.8-60 59.8 60 60-60 60 60 60-60 60 60 60-60v695q0 43.75-30.62 74.37Q781.75-80 738-80H222Zm516-60q20 0 32.5-12.5T783-185v-595H304v470h389v125q0 20 12.5 32.5T738-140ZM357-622v-60h240v60H357Zm0 134v-60h240v60H357Zm333-134q-12 0-21-9t-9-21q0-12 9-21t21-9q12 0 21 9t9 21q0 12-9 21t-21 9Zm0 129q-12 0-21-9t-9-21q0-12 9-21t21-9q12 0 21 9t9 21q0 12-9 21t-21 9ZM221-140h412v-110H177v65q0 20 12.65 32.5T221-140Zm-44 0v-110 110Z" />
+    </symbol>
+    <symbol id="sliders" viewBox="0 -960 960 960">
+      <path
+        d="M427-120v-225h60v83h353v60H487v82h-60Zm-307-82v-60h247v60H120Zm187-166v-82H120v-60h187v-84h60v226h-60Zm120-82v-60h413v60H427Zm166-165v-225h60v82h187v60H653v83h-60Zm-473-83v-60h413v60H120Z" />
+    </symbol>
+    <symbol id="clipboard" viewBox="0 -960 960 960">
+      <path
+        d="M180-120q-24.75 0-42.37-17.63Q120-155.25 120-180v-600q0-24.75 17.63-42.38Q155.25-840 180-840h205q5-35 32-57.5t63-22.5q36 0 63 22.5t32 57.5h205q24.75 0 42.38 17.62Q840-804.75 840-780v600q0 24.75-17.62 42.37Q804.75-120 780-120H180Zm0-60h600v-600H180v600Zm100-100h273v-60H280v60Zm0-170h400v-60H280v60Zm0-170h400v-60H280v60Zm224.5-187.5Q515-818 515-832t-10.5-24.5Q494-867 480-867t-24.5 10.5Q445-846 445-832t10.5 24.5Q466-797 480-797t24.5-10.5ZM180-180v-600 600Z" />
+    </symbol>
+    <symbol id="box" viewBox="0 -960 960 960">
+      <path
+        d="M180-80q-24.75 0-42.37-17.63Q120-115.25 120-140v-483q-17-6-28.5-21.39T80-680v-140q0-24.75 17.63-42.38Q115.25-880 140-880h680q24.75 0 42.38 17.62Q880-844.75 880-820v140q0 20.22-11.5 35.61T840-623v483q0 24.75-17.62 42.37Q804.75-80 780-80H180Zm0-540v480h600v-480H180Zm-40-60h680v-140H140v140Zm220 260h240v-60H360v60Zm120 40Z" />
+    </symbol>
+    <symbol id="shield" viewBox="0 -960 960 960">
+      <path
+        d="m436-347 228-228-42-41-183 183-101-101-44 44 142 143Zm44 266q-140-35-230-162.5T160-523v-238l320-120 320 120v238q0 152-90 279.5T480-81Zm0-62q115-38 187.5-143.5T740-523v-196l-260-98-260 98v196q0 131 72.5 236.5T480-143Zm0-337Z" />
+    </symbol>
+    <symbol id="shapes" viewBox="0 -960 960 960">
+      <path
+        d="m261-526 220-354 220 354H261ZM706-80q-74 0-124-50t-50-124q0-74 50-124t124-50q74 0 124 50t50 124q0 74-50 124T706-80Zm-586-25v-304h304v304H120Zm586.08-35Q754-140 787-173.08q33-33.09 33-81Q820-302 786.92-335q-33.09-33-81-33Q658-368 625-334.92q-33 33.09-33 81Q592-206 625.08-173q33.09 33 81 33ZM180-165h184v-184H180v184Zm189-421h224L481-767 369-586Zm112 0ZM364-349Zm342 95Z" />
+    </symbol>
+    <symbol id="money" viewBox="0 -960 960 960">
+      <path
+        d="M540-420q-50 0-85-35t-35-85q0-50 35-85t85-35q50 0 85 35t35 85q0 50-35 85t-85 35ZM220-280q-24.75 0-42.37-17.63Q160-315.25 160-340v-400q0-24.75 17.63-42.38Q195.25-800 220-800h640q24.75 0 42.38 17.62Q920-764.75 920-740v400q0 24.75-17.62 42.37Q884.75-280 860-280H220Zm100-60h440q0-42 29-71t71-29v-200q-42 0-71-29t-29-71H320q0 42-29 71t-71 29v200q42 0 71 29t29 71Zm480 180H100q-24.75 0-42.37-17.63Q40-195.25 40-220v-460h60v460h700v60ZM220-340v-400 400Z" />
+    </symbol>
+    <symbol id="speaker" viewBox="0 -960 960 960">
+      <path
+        d="M730-450v-60h150v60H730Zm50 290-121-90 36-48 121 90-36 48Zm-82-503-36-48 118-89 36 48-118 89ZM210-200v-160h-70q-24.75 0-42.37-17.63Q80-395.25 80-420v-120q0-24.75 17.63-42.38Q115.25-600 140-600h180l200-120v480L320-360h-50v160h-60Zm250-146v-268l-124 74H140v120h196l124 74Zm100 0v-268q27 24 43.5 58.5T620-480q0 41-16.5 75.5T560-346ZM300-480Z" />
+    </symbol>
+    <symbol id="upload" viewBox="0 -960 960 960">
+      <path
+        d="M452-202h60v-201l82 82 42-42-156-152-154 154 42 42 84-84v201ZM220-80q-24 0-42-18t-18-42v-680q0-24 18-42t42-18h361l219 219v521q0 24-18 42t-42 18H220Zm331-554v-186H220v680h520v-494H551ZM220-820v186-186 680-680Z" />
+    </symbol>
+    <symbol id="pdf" viewBox="0 -960 960 960">
+      <path
+        d="M331-431h37v-83h48q15.73 0 26.36-10.64Q453-535.28 453-551v-48q0-15.72-10.64-26.36Q431.73-636 416-636h-85v205Zm37-120v-48h48v48h-48Zm129 120h84q15 0 26-10.64 11-10.63 11-26.36v-131q0-15.72-11-26.36Q596-636 581-636h-84v205Zm37-37v-131h47v131h-47Zm133 37h37v-83h50v-37h-50v-48h50v-37h-87v205ZM260-200q-24 0-42-18t-18-42v-560q0-24 18-42t42-18h560q24 0 42 18t18 42v560q0 24-18 42t-42 18H260Zm0-60h560v-560H260v560ZM140-80q-24 0-42-18t-18-42v-620h60v620h620v60H140Zm120-740v560-560Z" />
+    </symbol>
+  </svg>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
